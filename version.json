@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.11.apk",
-  "note": "키 두 개(무료 먼저 → 막히면 유료 예비 키로 다시 읽기), 붙여넣기 칸 [모두 지우기] 고침"
+  "versionCode": 13,
+  "versionName": "1.12",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.12.apk",
+  "note": "19시→18시 오인식 고침, 무료/유료 키 표시, 입력칸 확인 버튼, 시간 증감 버튼·숫자 자판, 속도 개선, 원본 사진 보관, 화면 개선"
 }
