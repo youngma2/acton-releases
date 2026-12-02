@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.09",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.09.apk",
-  "note": "AI 오류 원인 표시·한도 낭비 줄이기, 애매한 칸 버튼식 확인(고르고 → 확인)"
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.10.apk",
+  "note": "확정 그림(워터마크·확정일·열람용), 드라이브/원드라이브 ActOn 폴더, 📂 확정 보관함, 보내기 그림/PDF 고르기"
 }
