@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.07",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.07.apk",
-  "note": "찍기 → 확인·수정 → 확정·보내기 3단계 화면, 서버가 붐빌 때 자동 재시도, 자동 업데이트"
+  "versionCode": 9,
+  "versionName": "1.08",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.08.apk",
+  "note": "애매한 칸 하나씩 확인, 사진 인식 시간 초과 개선, ◀▶ 달 이동, 이번 달 초기화, 종료 확인"
 }
