@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.12.apk",
-  "note": "19시→18시 오인식 고침, 무료/유료 키 표시, 입력칸 확인 버튼, 시간 증감 버튼·숫자 자판, 속도 개선, 원본 사진 보관, 화면 개선"
+  "versionCode": 14,
+  "versionName": "1.13",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.13.apk",
+  "note": "홈 화면 위젯 출근부, 공휴일 버튼, 특이사항·각주 고치기, 한글 입력 끊김 해결, 사진 넣은 뒤 방법 고르기·멈추기, ChatGPT·답 바로 넣기"
 }
