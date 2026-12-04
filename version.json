@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.18.apk",
-  "note": "AI는 보이는 대로 옮겨 적고 날짜·달은 앱이 계산, 잘린 사진·주말 근무도 받기"
+  "versionCode": 20,
+  "versionName": "1.19",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.19.apk",
+  "note": "주말 근무 확인 버튼, 사진과 한 칸씩 다시 보기, [다른 달이에요], 마지막 AI 답 보기, 읽기 속도"
 }
