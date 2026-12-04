@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.17",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.17.apk",
-  "note": "화이트보드 근무표 구조를 AI에 알려 줌, 날짜 밀림 감지·옮기기, 칸 위치 두 번 탭 맞추기, 유료 키 바로 읽기"
+  "versionCode": 19,
+  "versionName": "1.18",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.18.apk",
+  "note": "AI는 보이는 대로 옮겨 적고 날짜·달은 앱이 계산, 잘린 사진·주말 근무도 받기"
 }
