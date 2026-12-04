@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.15",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.15.apk",
-  "note": "한글 입력 보이게, 9를 8로 읽던 문제 줄이기, 칸 모드 기억, 보관함 꾹 눌러 지우기, 확정 때 폴더 창 없앰, 위젯 새 디자인"
+  "versionCode": 17,
+  "versionName": "1.16",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.16.apk",
+  "note": "AI 답 끊김 대책, 숫자만·8/9 시계 기준 질문, 제미나이·ChatGPT 붙여넣기 안내, 읽기 방법 버튼 순환"
 }
