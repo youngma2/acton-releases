@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.19",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.19.apk",
-  "note": "주말 근무 확인 버튼, 사진과 한 칸씩 다시 보기, [다른 달이에요], 마지막 AI 답 보기, 읽기 속도"
+  "versionCode": 21,
+  "versionName": "1.20",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.20.apk",
+  "note": "칸 사진 조각에서 칸이 잘려 안 보이던 문제 고침"
 }
