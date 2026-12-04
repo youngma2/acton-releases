@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.14.apk",
-  "note": "19시를 18시로 읽던 편향 줄이기(질문 글·사진 화질·읽기 설정), ChatGPT 답 붙여넣기 고침"
+  "versionCode": 16,
+  "versionName": "1.15",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.15.apk",
+  "note": "한글 입력 보이게, 9를 8로 읽던 문제 줄이기, 칸 모드 기억, 보관함 꾹 눌러 지우기, 확정 때 폴더 창 없앰, 위젯 새 디자인"
 }
