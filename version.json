@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.24",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.24.apk",
-  "note": "확인 네모가 실제 칸에 맞게(비스듬한 사진·손 선), 잠긴 달에 넣을 때 묻기, 확인 버튼 늘 보이게"
+  "versionCode": 26,
+  "versionName": "1.25",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.25.apk",
+  "note": "사진 자르기·펴기 화면(평일만/주말 포함), 확인 네모 한 줄 밀림 고침, 손으로 고른 칸 유지, 데이터 초기화"
 }
