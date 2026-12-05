@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.26",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.26.apk",
-  "note": "자르기 화면 아래 조절점이 끝까지 닿게, 자른 사진 화질을 예전(2400px)으로"
+  "versionCode": 28,
+  "versionName": "1.27",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.27.apk",
+  "note": "8·9를 닫힌 고리 개수로 가리기, 칸 옮기기는 먼저 묻기·되돌리기"
 }
