@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.23",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.23.apk",
-  "note": "앱 켜면 이번 달로, 출퇴근 취소 안내, 확인 상자를 실제 칸 선에 맞춤·[이 칸이 아니에요], 확정한 달 잠금, 확정·보내기 버튼 정리, 저장 설정 합침"
+  "versionCode": 25,
+  "versionName": "1.24",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.24.apk",
+  "note": "확인 네모가 실제 칸에 맞게(비스듬한 사진·손 선), 잠긴 달에 넣을 때 묻기, 확인 버튼 늘 보이게"
 }
