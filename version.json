@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.28",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.28.apk",
-  "note": "요일 줄이 잘려도 10/5 같은 날짜 숫자로 달 찾기, 자르기 돋보기·크게 보기·자동 맞추기, AI 답 전체 복사"
+  "versionCode": 30,
+  "versionName": "1.29",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.29.apk",
+  "note": "Google 드라이브 저장 오류(401) 고침 — 출입증을 새로 받아 다시 올림"
 }
