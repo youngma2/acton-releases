@@ -2,5 +2,5 @@
   "versionCode": 23,
   "versionName": "1.22",
   "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.22.apk",
-  "note": "숫자로 친 시간이 저장 안 되던 문제 고침, 입력 중 화면 밀림, 마지막으로 누른 칸 기억, 고치기 창 ±1·±5분"
+  "note": "Google 드라이브·원드라이브 로그인 자동 저장, 저장 결과 창, 위젯에 오늘 날짜, 설정 4묶음, 다른 달 [취소] 시 이 달로 넣기, 칸 밀림 보정"
 }
