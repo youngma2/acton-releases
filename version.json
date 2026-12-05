@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.25",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.25.apk",
-  "note": "사진 자르기·펴기 화면(평일만/주말 포함), 확인 네모 한 줄 밀림 고침, 손으로 고른 칸 유지, 데이터 초기화"
+  "versionCode": 27,
+  "versionName": "1.26",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.26.apk",
+  "note": "자르기 화면 아래 조절점이 끝까지 닿게, 자른 사진 화질을 예전(2400px)으로"
 }
