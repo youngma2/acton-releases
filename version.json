@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.22",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.22.apk",
-  "note": "Google 드라이브·원드라이브 로그인 자동 저장, 저장 결과 창, 위젯에 오늘 날짜, 설정 4묶음, 다른 달 [취소] 시 이 달로 넣기, 칸 밀림 보정"
+  "versionCode": 24,
+  "versionName": "1.23",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.23.apk",
+  "note": "앱 켜면 이번 달로, 출퇴근 취소 안내, 확인 상자를 실제 칸 선에 맞춤·[이 칸이 아니에요], 확정한 달 잠금, 확정·보내기 버튼 정리, 저장 설정 합침"
 }
