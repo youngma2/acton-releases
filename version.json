@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "1.31",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.31.apk",
-  "note": "위젯 [출근] 후 바로 사장님께 카톡 보내기(메뉴 › 출근 카톡에서 켜기·문구 수정)"
+  "versionCode": 33,
+  "versionName": "1.32",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.32.apk",
+  "note": "사진 스캔 결과가 위젯 출근부 시간과 다르면 비교 창에서 고르기(메뉴 › 출근부와 사진 비교에서 기준 분)"
 }
