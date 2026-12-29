@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "1.32",
-  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.32.apk",
-  "note": "사진 스캔 결과가 위젯 출근부 시간과 다르면 비교 창에서 고르기(메뉴 › 출근부와 사진 비교에서 기준 분)"
+  "versionCode": 34,
+  "versionName": "1.33",
+  "apkUrl": "https://raw.githubusercontent.com/youngma2/acton-releases/main/ActOn_v1.33.apk",
+  "note": "구글 드라이브·원드라이브를 연결해 두면 근무 기록을 하루 한 번 자동 백업(최근 14일치), 문의 메일 추가"
 }
